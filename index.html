@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be my Christmas wish?</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background-color: #ffffff !important;
+            padding-top: 84px;
+            box-sizing: border-box;
+        }
+        .christmas-wire {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 84px;
+            z-index: 1000;
+            pointer-events: none;
+        }
+        .christmas-wire svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+        @keyframes bulb-glow {
+            0%, 100% { opacity: 1; filter: drop-shadow(0 0 5px currentColor); }
+            50% { opacity: 0.45; filter: drop-shadow(0 0 1px currentColor); }
+        }
+        .bulb {
+            animation: bulb-glow 1.8s ease-in-out infinite;
+        }
+        .bulb:nth-child(even) {
+            animation-delay: 0.9s;
+        }
+    </style>
+</head>
+<body>
+    <div class="christmas-wire" aria-hidden="true">
+        <svg viewBox="0 0 1200 90" preserveAspectRatio="none">
+            <path d="M0,12 Q75,46 150,14 T300,14 T450,14 T600,14 T750,14 T900,14 T1050,14 T1200,14"
+                  fill="none" stroke="#2e4d3b" stroke-width="3" />
+            <g class="bulb" style="color: #e53935;">
+                <rect x="71" y="27" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="75" cy="43" rx="7" ry="11" fill="#e53935" />
+            </g>
+            <g class="bulb" style="color: #fdd835;">
+                <rect x="146" y="13" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="150" cy="29" rx="7" ry="11" fill="#fdd835" />
+            </g>
+            <g class="bulb" style="color: #43a047;">
+                <rect x="221" y="27" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="225" cy="43" rx="7" ry="11" fill="#43a047" />
+            </g>
+            <g class="bulb" style="color: #1e88e5;">
+                <rect x="296" y="13" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="300" cy="29" rx="7" ry="11" fill="#1e88e5" />
+            </g>
+            <g class="bulb" style="color: #e53935;">
+                <rect x="371" y="27" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="375" cy="43" rx="7" ry="11" fill="#e53935" />
+            </g>
+            <g class="bulb" style="color: #fdd835;">
+                <rect x="446" y="13" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="450" cy="29" rx="7" ry="11" fill="#fdd835" />
+            </g>
+            <g class="bulb" style="color: #43a047;">
+                <rect x="521" y="27" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="525" cy="43" rx="7" ry="11" fill="#43a047" />
+            </g>
+            <g class="bulb" style="color: #1e88e5;">
+                <rect x="596" y="13" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="600" cy="29" rx="7" ry="11" fill="#1e88e5" />
+            </g>
+            <g class="bulb" style="color: #e53935;">
+                <rect x="671" y="27" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="675" cy="43" rx="7" ry="11" fill="#e53935" />
+            </g>
+            <g class="bulb" style="color: #fdd835;">
+                <rect x="746" y="13" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="750" cy="29" rx="7" ry="11" fill="#fdd835" />
+            </g>
+            <g class="bulb" style="color: #43a047;">
+                <rect x="821" y="27" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="825" cy="43" rx="7" ry="11" fill="#43a047" />
+            </g>
+            <g class="bulb" style="color: #1e88e5;">
+                <rect x="896" y="13" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="900" cy="29" rx="7" ry="11" fill="#1e88e5" />
+            </g>
+            <g class="bulb" style="color: #e53935;">
+                <rect x="971" y="27" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="975" cy="43" rx="7" ry="11" fill="#e53935" />
+            </g>
+            <g class="bulb" style="color: #fdd835;">
+                <rect x="1046" y="13" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="1050" cy="29" rx="7" ry="11" fill="#fdd835" />
+            </g>
+            <g class="bulb" style="color: #43a047;">
+                <rect x="1121" y="27" width="8" height="6" rx="1" fill="#333" />
+                <ellipse cx="1125" cy="43" rx="7" ry="11" fill="#43a047" />
+            </g>
+        </svg>
+    </div>
+
+    <div class="container">
+        <h1>Be my Christmas wish?</h1>
+        <div class="buttons">
+            <button class="yes-button" onclick="handleYesClick()">Yes</button>
+            <button class="no-button" onclick="handleNoClick()">No</button>
+        </div>
+        <div class="gif_container">
+            <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW5lenZyZHI5OXM2eW95b3pmMG40cWVrMDhtNjVuM3A4dGNxa2g2dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/VM1fcpu2bKs1e2Kdbj/giphy.gif" alt="Cute GIF">
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
